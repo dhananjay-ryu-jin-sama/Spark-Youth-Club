@@ -92,7 +92,7 @@ function parseHash() {
 }
 function markNav(name) {
   document.querySelectorAll('.nav__links a').forEach((a) => a.classList.toggle('is-active', a.dataset.nav === name && !a.dataset.scroll));
-  document.title = { home: 'Spark Youth Club | The Spark In You', events: 'Events | Spark Youth Club', calendar: 'Program calendar | Spark Youth Club', gallery: 'Gallery | Spark Youth Club' }[name];
+  document.title = { home: 'Spark Youth Club Coimbatore | ISKCON Youth Group', events: 'Youth events in Coimbatore | Spark Youth Club', calendar: 'Saturday program calendar | Spark Youth Club Coimbatore', gallery: 'Photo gallery | Spark Youth Club Coimbatore' }[name];
 }
 async function swap(name, params, entered) {
   let mod;

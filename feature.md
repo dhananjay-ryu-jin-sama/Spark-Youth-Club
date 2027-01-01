@@ -25,8 +25,8 @@ I also want a program calander option where it is like a calander but in the dat
 10.in the home page just after hero section i want a regester button the info that required ot be collected refer index_underway.html
 11.Contact Us
 locaiton: ISKCON Temple, Coimbatore, Tamil Nadu, India
-mobile: +91 98765 43210
-mail: spark@iskconcoimbatore.org
+mobile: +91 63792 54836
+mail: sparkcoimbatore@gmail.com
 insta: https://www.instagram.com/sparkcbe/
 
 12.I want the website to be absolutly a killer website that no one would have ever expected from a comunity.

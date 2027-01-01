@@ -33,7 +33,7 @@ function heroHTML() {
         <span class="line line--out" aria-hidden="true">${chars('In You')}</span>
       </h1>
       <div class="hero__row">
-        <p class="lead" data-hero-fade>A spark is all it takes to ignite a life-changing experience. Spark Youth Club is where young Coimbatore comes to ask big questions, make real friends and find out what they are made of.</p>
+        <p class="lead" data-hero-fade>A spark is all it takes to ignite a life-changing experience. Spark Youth Club is ISKCON's youth club where young Coimbatore comes to ask big questions, make real friends and find out what they are made of.</p>
         <div class="hero__actions" data-hero-fade>
           <button class="btn btn--lg" data-register data-magnetic>Ignite your spark ${icon('arrow')}</button>
           <a class="btn btn--lg btn--ghost" href="#/" data-scroll="events">Explore events</a>
@@ -176,8 +176,8 @@ function contactHTML() {
       <p class="lead" data-reveal style="margin-top:16px">Questions, ideas, or just want to know what to expect on your first Saturday? Reach out. A real person replies.</p>
       <div class="contact__list">
         ${item('https://www.google.com/maps/search/?api=1&query=ISKCON+Temple+Coimbatore', 'pin', 'Location', 'ISKCON Temple, Coimbatore, Tamil Nadu, India', true)}
-        ${item('tel:+919876543210', 'phone', 'Mobile', '+91 98765 43210')}
-        ${item('mailto:spark@iskconcoimbatore.org', 'mail', 'Mail', 'spark@iskconcoimbatore.org')}
+        ${item('tel:+916379254836', 'phone', 'Mobile', '+91 63792 54836')}
+        ${item('mailto:sparkcoimbatore@gmail.com', 'mail', 'Mail', 'sparkcoimbatore@gmail.com')}
         ${item('https://www.instagram.com/sparkcbe/', 'instagram', 'Instagram', '@sparkcbe', true)}
       </div>
     </div>
